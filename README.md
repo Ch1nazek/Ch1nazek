@@ -29,9 +29,7 @@
   </tr>
 </table>
 
-<p align="center">
-<img width="80" height="120" src="https://github.com/user-attachments/assets/bd38073a-45e2-4aae-a042-f4ef4f99440c" />
-</p>
+
 <img src="https://github.com/user-attachments/assets/b27ed629-007d-46ba-a42d-8f34fd12d877" alt="Divider" width="1000" height="12">
 <table>
   <tr>
