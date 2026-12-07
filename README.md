@@ -21,7 +21,7 @@
       <p>chinazek ◞  chiz ◞  ᴄыᴩниᴋ</p>
       <p>ᴇng/rus |⠀ ⎯ ⠀| Ᏼ'dᴀy 10 Ꭺᴩril</p>
       <p>adhd     ◞    quite shy</p>
-      <p>i spend most of my time offtab, but feel</p>
+      <p>i spend most of my time offtab</p>
       <p>free to interact or sit w me! i often</p>
       <p>reply to whispers late and arent</p>
       <p>very good at continuing convos tho..</p>
