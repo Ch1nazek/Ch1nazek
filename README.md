@@ -19,8 +19,8 @@
   <tr>
     <th align="center">
       <p>chinazek ◞  chiz ◞  ᴄыᴩниᴋ</p>
-      <p>ᴇng/rus |⠀ ⎯ ⠀| Ᏼ'dᴀy 10 Ꭺᴩril</p>
-      <p>adhd     ◞    quite shy</p>
+      <p>ᴇng/rus | Ᏼ'dᴀy 10 Ꭺᴩril</p>
+      <p>adhd | quite shy</p>
       <p>i spend most of my time offtab</p>
       <p>free to interact or sit w me! i often</p>
       <p>reply to whispers late and arent</p>
@@ -37,6 +37,7 @@
       <img src="https://github.com/user-attachments/assets/c060475a-ffdc-4cbe-ad0b-138ca9576b5b" height="111"/>
     </td>
     <td>
+     <p><a href="https://followish.io/mywishlist/espopgyhsw9b7y">gifts</a></p>
       <p><a href="https://t.me/ch1z_z">Telegram - info and stickersss</a></p>
       <p><a href="https://en.pronouns.page/@Chinazek">Pronouns page</a></p>
       <p><a href="https://discord.com/users/1197654681317556316">Discord</a></p>
